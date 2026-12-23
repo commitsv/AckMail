@@ -160,8 +160,8 @@ für deinen Posteingang.</string>
 	<string>Absenderadresse hinzufügen</string>
 	<key>Add signature</key>
 	<string>Signatur hinzufügen</string>
-	<key>Added to every request. For example: sign off as Sharad, keep replies under 120 words, never accept meetings without asking.</key>
-	<string>Wird jeder Anfrage hinzugefügt. Zum Beispiel: als Sharad unterschreiben, Antworten unter 120 Wörtern halten und Termine nie ohne Rückfrage annehmen.</string>
+	<key>Added to every request. For example: sign off as Alex, keep replies under 120 words, never accept meetings without asking.</key>
+	<string>Wird jeder Anfrage hinzugefügt. Zum Beispiel: als Alex unterschreiben, Antworten unter 120 Wörtern halten und Termine nie ohne Rückfrage annehmen.</string>
 	<key>Adds a standard receipt request to outgoing mail. The recipient’s mail app may ignore or decline it; AckMail cannot guarantee a receipt.</key>
 	<string>Fügt ausgehenden Nachrichten eine übliche Lesebestätigungsanfrage hinzu. Die App des Empfängers kann sie ignorieren oder ablehnen; AckMail kann keine Bestätigung garantieren.</string>
 	<key>Agent client</key>

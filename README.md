@@ -5,7 +5,7 @@
 
 Email for macOS, built with SwiftUI, AppKit and Rust.
 
-[Download 1.0.4 (DMG)](https://github.com/sharadvc/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.dmg) · [Download 1.0.4 (ZIP)](https://github.com/sharadvc/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.zip) · [All releases](https://github.com/sharadvc/AckMail/releases)
+[Download 1.0.4 (DMG)](https://github.com/commitsv/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.dmg) · [Download 1.0.4 (ZIP)](https://github.com/commitsv/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.zip) · [All releases](https://github.com/commitsv/AckMail/releases)
 
 </div>
 
@@ -13,7 +13,7 @@ Email for macOS, built with SwiftUI, AppKit and Rust.
 
 **AckMail 1.0.4, build 7** is the stable release. The download requires **Apple Silicon and macOS 14 or later**. Intel users need to build from source on an Intel Mac. Intel builds and graphical testing on macOS 14 remain unverified.
 
-1. Download the [DMG installer](https://github.com/sharadvc/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.dmg) or [ZIP archive](https://github.com/sharadvc/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.zip) and its matching `.sha256` file from [GitHub Releases](https://github.com/sharadvc/AckMail/releases/tag/v1.0.4).
+1. Download the [DMG installer](https://github.com/commitsv/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.dmg) or [ZIP archive](https://github.com/commitsv/AckMail/releases/download/v1.0.4/AckMail-1.0.4-arm64.zip) and its matching `.sha256` file from [GitHub Releases](https://github.com/commitsv/AckMail/releases/tag/v1.0.4).
 2. In the download folder, verify the checksum:
    - DMG: `shasum -a 256 -c AckMail-1.0.4-arm64.dmg.sha256`
    - ZIP: `shasum -a 256 -c AckMail-1.0.4-arm64.zip.sha256`
@@ -56,7 +56,7 @@ Enable **FileVault** in macOS System Settings → Privacy & Security to protect 
 
 Choose **AckMail → Check for updates** to open the public releases page. Updates are installed manually. Quit AckMail before replacing the app; replacing the bundle preserves application data and Keychain items. Back up before upgrading.
 
-Report bugs through [GitHub Issues](https://github.com/sharadvc/AckMail/issues). Include the app version, macOS version and steps to reproduce. Do not post emails, credentials or private backups.
+Report bugs through [GitHub Issues](https://github.com/commitsv/AckMail/issues). Include the app version, macOS version and steps to reproduce. Do not post emails, credentials or private backups.
 
 ## Build from a source checkout
 
@@ -65,7 +65,7 @@ The source is available under the MIT license. Clone it before running the build
 Requirements: macOS 14+, Xcode command-line tools with Swift 5.9+, Rust/Cargo and Python 3.
 
 ```sh
-git clone https://github.com/sharadvc/AckMail.git
+git clone https://github.com/commitsv/AckMail.git
 cd AckMail
 bash build.sh
 ```

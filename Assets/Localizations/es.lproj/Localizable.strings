@@ -64,8 +64,8 @@
 	<string>Añadir destinatarios</string>
 	<key>Add signature</key>
 	<string>Añadir firma</string>
-	<key>Added to every request. For example: sign off as Sharad, keep replies under 120 words, never accept meetings without asking.</key>
-	<string>Añadido a cada solicitud. Por ejemplo: firmar como Sharad, mantener las respuestas por debajo de 120 palabras, nunca aceptar reuniones sin preguntar.</string>
+	<key>Added to every request. For example: sign off as Alex, keep replies under 120 words, never accept meetings without asking.</key>
+	<string>Añadido a cada solicitud. Por ejemplo: firmar como Alex, mantener las respuestas por debajo de 120 palabras, nunca aceptar reuniones sin preguntar.</string>
 	<key>All Accounts</key>
 	<string>Todas las cuentas</string>
 	<key>All Mails</key>

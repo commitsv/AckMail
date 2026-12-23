@@ -4,7 +4,7 @@ Stable release, build 3. Apple Silicon, macOS 14 or later.
 
 ## Download
 
-Download `AckMail-1.0.0-arm64.zip` and its `.sha256` file from the [public release](https://github.com/sharadvc/AckMail/releases/tag/v1.0.0). Unzip and move AckMail.app to Applications.
+Download `AckMail-1.0.0-arm64.zip` and its `.sha256` file from the [public release](https://github.com/commitsv/AckMail/releases/tag/v1.0.0). Unzip and move AckMail.app to Applications.
 
 The app uses local Apple Development signing and is not notarized. macOS may block the first launch. Read the [installation instructions](Install.md) before opening it.
 
@@ -32,4 +32,4 @@ Real-provider certification, full VoiceOver acceptance and Instruments performan
 
 Quit AckMail before replacing the app. Application data and Keychain entries are preserved; make a backup before upgrading. Exported backups are unencrypted and must be protected.
 
-Report reproducible problems in [GitHub Issues](https://github.com/sharadvc/AckMail/issues). Do not attach private mail, credentials or backup files. See [Support.md](Support.md) for privacy-safe diagnostics and recovery.
+Report reproducible problems in [GitHub Issues](https://github.com/commitsv/AckMail/issues). Do not attach private mail, credentials or backup files. See [Support.md](Support.md) for privacy-safe diagnostics and recovery.

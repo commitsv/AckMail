@@ -92,7 +92,7 @@ The first real ad-hoc artifact passed signature integrity but failed `--coretest
 
 ## Stable public download
 
-At the owner's request, 1.0.0 build 3 is published as a stable GitHub Release, not a prerelease. The owner explicitly approved making sharadvc/AckMail public, including source and full Git history. Binaries, user documentation and Check for updates use that repository. A high-specificity credential-pattern scan of all 737 historical blobs returned no matches; this is a bounded scan, not proof that no sensitive information exists. Stable is a release channel, not a claim that unverified provider, accessibility or performance acceptance has occurred.
+At the owner's request, 1.0.0 build 3 is published as a stable GitHub Release, not a prerelease. The owner explicitly approved making commitsv/AckMail public, including source and full Git history. Binaries, user documentation and Check for updates use that repository. A high-specificity credential-pattern scan of all 737 historical blobs returned no matches; this is a bounded scan, not proof that no sensitive information exists. Stable is a release channel, not a claim that unverified provider, accessibility or performance acceptance has occurred.
 
 ## Streaming patch release
 

@@ -13,7 +13,7 @@ ci = (root/'.github/workflows/ci.yml').read_text()
 for command in ('swift build -c release', 'Tests/local_regressions.py', 'cargo test --locked'):
     assert command in ci, command
 assert 'Check for updates' in (root/'Sources/Boop/App.swift').read_text()
-assert 'https://github.com/sharadvc/AckMail/releases' in (root/'Sources/Boop/ReleaseLinks.swift').read_text()
+assert 'https://github.com/commitsv/AckMail/releases' in (root/'Sources/Boop/ReleaseLinks.swift').read_text()
 assert 'Docs/Install.md' in (root/'README.md').read_text()
 
 readme = (root/"README.md").read_text()
